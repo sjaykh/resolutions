@@ -39,6 +39,10 @@ npm install
 npm run dev
 ```
 
+## Demo data
+
+`supabase/seed.sql` adds 14 demo people, 6 resolutions and some check-ins, with dates relative to today. Run it in the SQL editor. The demo people are not real and cannot sign in. Run `supabase/seed_remove.sql` to delete them, and do so before a public launch.
+
 ## Deploy
 
 Any host that runs Next.js works. On [Vercel](https://vercel.com): import the repository, add the two environment variables, deploy, then add `https://YOUR-DOMAIN/login` to the Supabase redirect URLs.
