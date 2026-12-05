@@ -64,3 +64,7 @@ body {
   color: var(--color-ink);
 }
 .field:focus { outline: none; border-color: var(--color-accent); }
+
+/* Horizontal chip rows scroll by touch; the scrollbar itself is hidden. */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

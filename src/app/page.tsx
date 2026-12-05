@@ -54,7 +54,7 @@ export default function Explore() {
         <span className="mt-1.5 block text-xl leading-tight tracking-[-0.01em] text-mute">Public Displays of Accountability</span>
       </h1>
       <SetupNotice />
-      <div className="-mx-5 flex gap-2 overflow-x-auto px-5">
+      <div className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5">
         {(["All", ...CATEGORIES] as const).map((c) => (
           <button key={c} onClick={() => setCat(c)} className={`h-11 shrink-0 rounded-full px-4 text-sm ${c === cat ? "bg-ink font-semibold text-ground" : "border border-line"}`}>
             {c}
